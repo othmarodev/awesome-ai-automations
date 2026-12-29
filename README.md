@@ -108,6 +108,7 @@ Every tool here automates a recurring chore: writing release notes, chasing invo
 - [pr-size-labeler](https://github.com/CodelyTV/pr-size-labeler) - Warns when a PR is too big and suggests splitting it. 🔓
 - [actions/stale](https://github.com/actions/stale) - Nudges and archives stale issues and PRs. 🔓
 - [all-contributors](https://github.com/all-contributors/all-contributors) - Welcomes and credits first-time contributors. 🔓
+- [reviewdog](https://github.com/reviewdog/reviewdog) - Posts linter and analyzer findings as inline review comments on the PR. 🔓
 
 ### Code, releases & deploy
 

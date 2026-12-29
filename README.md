@@ -118,6 +118,7 @@ Every tool here automates a recurring chore: writing release notes, chasing invo
 - [semantic-release](https://github.com/semantic-release/semantic-release) - Automate versioning, tagging, publishing, and release notes. 🔓
 - [Sentry](https://github.com/getsentry/sentry) - Turns runtime errors into deduplicated issues with suggested fixes. 🔓
 - [release-please](https://github.com/googleapis/release-please) - Turns conventional commits into release PRs, changelogs and version bumps. 🔓
+- [Release Drafter](https://github.com/release-drafter/release-drafter) - Drafts your next release notes as pull requests are merged. 🔓
 
 ## Contributing
 

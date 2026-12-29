@@ -92,6 +92,7 @@ Every tool here automates a recurring chore: writing release notes, chasing invo
 - [Qodo](https://www.qodo.ai) - Generates and maintains unit tests for changed files.
 - [Codecov](https://about.codecov.io) - Coverage gates that block PRs which drop coverage.
 - [Gitleaks](https://github.com/gitleaks/gitleaks) - Scans diffs for committed secrets before merge. 🔓
+- [TruffleHog](https://github.com/trufflesecurity/trufflehog) - Finds and verifies leaked credentials in repos, history and CI. 🔓
 
 ### Documentation
 

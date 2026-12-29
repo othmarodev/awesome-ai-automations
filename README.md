@@ -109,6 +109,7 @@ Every tool here automates a recurring chore: writing release notes, chasing invo
 - [actions/stale](https://github.com/actions/stale) - Nudges and archives stale issues and PRs. 🔓
 - [all-contributors](https://github.com/all-contributors/all-contributors) - Welcomes and credits first-time contributors. 🔓
 - [reviewdog](https://github.com/reviewdog/reviewdog) - Posts linter and analyzer findings as inline review comments on the PR. 🔓
+- [create-pull-request](https://github.com/peter-evans/create-pull-request) - Opens a PR automatically for any change a workflow made. 🔓
 
 ### Code, releases & deploy
 

@@ -58,6 +58,7 @@ Every tool here automates a recurring chore: writing release notes, chasing invo
 
 ### Small business
 
+- [Leadsets](https://www.leadsets.ai/) - Automate prospect research and work email verification.
 - [Landbot](https://landbot.io) - No-code WhatsApp/web chatbots for FAQs and bookings.
 - [GoHighLevel](https://www.gohighlevel.com) - Instant lead response, follow-up, and CRM automation.
 - [Chaser](https://www.chaserhq.com) - Automated invoice payment reminders and chasing.
